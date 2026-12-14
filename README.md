@@ -1,5 +1,7 @@
 # DoIPlane
 
+[![CI](https://github.com/ErenYeager1836/doip-ecu/actions/workflows/ci.yml/badge.svg)](https://github.com/ErenYeager1836/doip-ecu/actions/workflows/ci.yml)
+
 **A DoIP + UDS diagnostic ECU for QNX 8.0.** Two QNX-native processes, built with
 `qcc`, booted on real QNX Neutrino 8.0.0 in QEMU, and verified by a 39-check
 protocol suite, an independent third-party client, fault-isolation tests, and a
