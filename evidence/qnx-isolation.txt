@@ -1,0 +1,7 @@
+[PASS] 01 baseline ReadDataByIdentifier over DoIP - 62f190314e583844304543553030303030303031
+[PASS] 02 uds_core killed: doipd stays up and returns DoIP NACK 0x8003 code 0x06 (target unreachable) - NACK code=0x06
+[PASS] 03 uds_core restarted: doipd reconnects through QNX name service; same TCP connection works - VIN=1NX8D0ECU00000001 in 0.63 ms
+[PASS] 04 diagctl inject-dtc 0x123456 09 via QNX MsgSend is visible over DoIP ReadDTCInformation - injected DTC 0x123456 status 0x09 via QNX native IPC; DoIP 0x19 0x02 -> 5902ff0102030912345609
+[PASS] 05 ClearDiagnosticInformation 0x14 over DoIP; 0x19 0x01 reports 0 DTCs - 0x19 0x01 -> 5901ff010000
+
+5/5 isolation checks passed

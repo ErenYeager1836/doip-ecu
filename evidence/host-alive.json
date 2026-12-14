@@ -1,0 +1,23 @@
+{
+  "target": "127.0.0.1:13491",
+  "passed": 2,
+  "total": 2,
+  "failed": false,
+  "duration_s": 2.031,
+  "results": [
+    {
+      "name": "Alive check: entity sends 0x0007, tester answers 0x0008, link stays up",
+      "ok": true,
+      "detail": "alive check 0x0007 arrived after 402 ms, tester replied 0x0008, link stayed usable",
+      "ms": 824.511
+    },
+    {
+      "name": "Alive check timeout: unanswered 0x0007 closes the TCP_DATA socket",
+      "ok": true,
+      "detail": "unanswered alive check -> socket closed",
+      "ms": 1206.184
+    }
+  ],
+  "latencies": [],
+  "timestamp_utc": "2026-12-14T17:32:19Z"
+}

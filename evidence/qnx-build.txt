@@ -1,0 +1,30 @@
+$ uname -a
+Linux archlinux 7.3.7-arch1-1 #1 SMP PREEMPT_DYNAMIC Fri, 04 Dec 2026 16:41:30 +0000 x86_64 GNU/Linux
+$ qcc -V
+cc: targets available in /home/erenyeager/qnx800/host/linux/x86_64/etc/qcc:
+	12.2.0,gcc_ntox86_64_cxx
+	12.2.0,gcc_ntox86_64	(default)
+	12.2.0,gcc_ntoaarch64le
+	12.2.0,gcc_ntox86_64_gpp
+	12.2.0,gcc_ntoaarch64le_cxx
+	12.2.0,gcc_ntoaarch64le_gpp
+$ make -C target clean qnx ARCH=x86_64
+make: Entering directory '/home/erenyeager/doip-ecu/target'
+rm -rf build
+make: Leaving directory '/home/erenyeager/doip-ecu/target'
+make: Entering directory '/home/erenyeager/doip-ecu/target'
+mkdir -p build/qnx
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -Werror -I./include doipd/doipd.c ./common/uds_link_qnx.c ./common/platform.c -lsocket -lslog2 -o build/qnx/doipd
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -Werror -I./include uds_core/uds_core.c ./common/uds_engine.c ./common/platform.c -lsocket -lslog2 -o build/qnx/uds_core
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -Werror -I./include diagctl/diagctl.c ./common/uds_link_qnx.c ./common/platform.c -lsocket -lslog2 -o build/qnx/diagctl
+make: Leaving directory '/home/erenyeager/doip-ecu/target'
+
+$ file target/build/qnx/*
+/home/erenyeager/doip-ecu/target/build/qnx/diagctl:  ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=6b389ddff63c0418019e5ac2212602a4, with debug_info, not stripped
+/home/erenyeager/doip-ecu/target/build/qnx/doipd:    ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=f799bea9c288aab6535b2c89ad3b312f, with debug_info, not stripped
+/home/erenyeager/doip-ecu/target/build/qnx/uds_core: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=d4397bfe7f344de973bb5fd60faa03b6, with debug_info, not stripped
+
+$ sha256sum target/build/qnx/*
+7e96c5c964befac8dda4a158ef151c40d402064859e905cc697cf602396506fe  /home/erenyeager/doip-ecu/target/build/qnx/diagctl
+9654acdfc28b78205c2f1cda2d2a0e07ae2b43a30aa29603553ebcc4f110e8e0  /home/erenyeager/doip-ecu/target/build/qnx/doipd
+cac82173b8447eb7ec65e926853f33abba635a35bdf2bb1188850d608f9e3551  /home/erenyeager/doip-ecu/target/build/qnx/uds_core

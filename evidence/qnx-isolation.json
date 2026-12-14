@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "name": "baseline ReadDataByIdentifier over DoIP",
+      "ok": true,
+      "detail": "62f190314e583844304543553030303030303031"
+    },
+    {
+      "name": "uds_core killed: doipd stays up and returns DoIP NACK 0x8003 code 0x06 (target unreachable)",
+      "ok": true,
+      "detail": "NACK code=0x06"
+    },
+    {
+      "name": "uds_core restarted: doipd reconnects through QNX name service; same TCP connection works",
+      "ok": true,
+      "detail": "VIN=1NX8D0ECU00000001 in 0.63 ms"
+    },
+    {
+      "name": "diagctl inject-dtc 0x123456 09 via QNX MsgSend is visible over DoIP ReadDTCInformation",
+      "ok": true,
+      "detail": "injected DTC 0x123456 status 0x09 via QNX native IPC; DoIP 0x19 0x02 -> 5902ff0102030912345609"
+    },
+    {
+      "name": "ClearDiagnosticInformation 0x14 over DoIP; 0x19 0x01 reports 0 DTCs",
+      "ok": true,
+      "detail": "0x19 0x01 -> 5901ff010000"
+    }
+  ]
+}

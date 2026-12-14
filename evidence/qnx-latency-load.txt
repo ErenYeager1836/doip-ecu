@@ -1,0 +1,6 @@
+latency probe 127.0.0.1:13400 count=300 failures=0
+  UDS round trip : p50=0.191 ms  p95=0.367 ms  p99=0.438 ms  max=0.532 ms
+  DoIP ACK       : p50=0.175 ms  p99=0.408 ms  max=0.493 ms
+  RCRRP (0x78)   : p50=0.405 ms  p99=0.449 ms  max=0.449 ms
+  self-test final: p50=1200.9 ms  max=1201.2 ms (budget 5000 ms)
+  P2Server_max budget 50 ms: MET

@@ -1,0 +1,21 @@
+# Build outputs
+target/build/
+*.o
+*.a
+*.so
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local QNX runtime images / proprietary SDP artefacts (never commit these)
+qnx-runtime/
+qnx800/
+*.ifs
+*.ifs.bin
+
+# Editor / OS
+.DS_Store
+*.swp

@@ -1,0 +1,142 @@
+[10545.740] DoIP entity on port 13490: entity=0x0100 VIN=1NX8D0ECU00000001 max_payload=16384 host_sim=yes
+[10547.028] tcp connected from 127.0.0.1:58520 fd=5 slot=0
+[10547.028] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.028] tcp close fd=5 tester=0x0E80 (peer closed)
+[10547.029] tcp connected from 127.0.0.1:58528 fd=5 slot=0
+[10547.029] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.029] tcp close fd=5 tester=0x0E80 (peer closed)
+[10547.029] tcp connected from 127.0.0.1:58544 fd=5 slot=0
+[10547.029] routing activation denied: unknown tester SA 0x0123
+[10547.029] tcp close fd=5 tester=0x0000 (protocol requested close)
+[10547.029] tcp connected from 127.0.0.1:58550 fd=5 slot=0
+[10547.030] routing activation denied: unsupported type 0x05 (SA 0x0E81)
+[10547.030] tcp close fd=5 tester=0x0000 (protocol requested close)
+[10547.030] tcp connected from 127.0.0.1:58566 fd=5 slot=0
+[10547.030] tcp close fd=5 tester=0x0000 (protocol requested close)
+[10547.030] tcp connected from 127.0.0.1:58576 fd=5 slot=0
+[10547.030] tcp invalid DoIP header version=0x02 inverse=0x00
+[10547.030] tcp close fd=5 tester=0x0000 (invalid pattern format)
+[10547.030] tcp connected from 127.0.0.1:58578 fd=5 slot=0
+[10547.030] tcp invalid DoIP header version=0x04 inverse=0xFB
+[10547.030] tcp close fd=5 tester=0x0000 (invalid pattern format)
+[10547.030] tcp connected from 127.0.0.1:58582 fd=5 slot=0
+[10547.030] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.030] tcp unknown payload type 0x1234 from tester=0x0E80
+[10547.031] tcp close fd=5 tester=0x0E80 (peer closed)
+[10547.031] tcp connected from 127.0.0.1:58592 fd=5 slot=0
+[10547.031] diag rejected: routing not active on fd=5
+[10547.031] tcp close fd=5 tester=0x0000 (protocol requested close)
+[10547.031] tcp connected from 127.0.0.1:58606 fd=5 slot=0
+[10547.031] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.031] diag rejected: unknown target 0x0200
+[10547.031] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=20 (final)
+[10547.031] tcp close fd=5 tester=0x0E80 (peer closed)
+[10547.031] tcp connected from 127.0.0.1:58612 fd=5 slot=0
+[10547.031] tcp payload too large: 16385 > 16384
+[10547.031] tcp close fd=5 tester=0x0000 (payload too large)
+[10547.032] tcp connected from 127.0.0.1:58628 fd=5 slot=0
+[10547.032] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.032] tcp connected from 127.0.0.1:58630 fd=6 slot=1
+[10547.032] routing activation denied: SA 0x0E80 active on another socket
+[10547.032] tcp close fd=6 tester=0x0000 (protocol requested close)
+[10547.032] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=20 (final)
+[10547.032] tcp connected from 127.0.0.1:58634 fd=6 slot=1
+[10547.032] routing activated: tester SA=0x0E81 -> entity 0x0100 on fd=6
+[10547.032] tcp connected from 127.0.0.1:58640 fd=7 slot=2
+[10547.032] routing activated: tester SA=0x0E82 -> entity 0x0100 on fd=7
+[10547.032] tcp connected from 127.0.0.1:58656 fd=8 slot=3
+[10547.032] routing activated: tester SA=0x0E83 -> entity 0x0100 on fd=8
+[10547.032] tcp connected from 127.0.0.1:58670 fd=9 slot=4
+[10547.032] routing activation denied: all TCP_DATA sockets active
+[10547.032] tcp close fd=9 tester=0x0000 (protocol requested close)
+[10547.033] tcp close fd=5 tester=0x0E80 (peer closed)
+[10547.033] tcp close fd=6 tester=0x0E81 (peer closed)
+[10547.033] tcp close fd=7 tester=0x0E82 (peer closed)
+[10547.033] tcp close fd=8 tester=0x0E83 (peer closed)
+[10547.033] tcp connected from 127.0.0.1:58686 fd=5 slot=0
+[10547.033] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.033] routing activation denied: SA 0x0E81 does not match active SA 0x0E80
+[10547.033] tcp close fd=5 tester=0x0E80 (protocol requested close)
+[10547.033] tcp connected from 127.0.0.1:58690 fd=5 slot=0
+[10547.033] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.033] diag rejected: SA 0x0E81 does not match activated SA 0x0E80
+[10547.033] tcp close fd=5 tester=0x0E80 (protocol requested close)
+[10547.033] tcp connected from 127.0.0.1:58698 fd=5 slot=0
+[10547.034] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.034] tcp close fd=5 tester=0x0E80 (peer closed)
+[10547.034] tcp connected from 127.0.0.1:58712 fd=5 slot=0
+[10547.034] tcp close fd=5 tester=0x0000 (peer closed)
+[10547.034] tcp connected from 127.0.0.1:58722 fd=5 slot=0
+[10547.034] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10547.034] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=20 (final)
+[10547.034] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=47 (final)
+[10547.034] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 7F len=3 (final)
+[10547.034] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 7F len=3 (final)
+[10547.035] diag rx SA=0x0E80 TA=0x0100 UDS=99 -> 7F len=3 (final)
+[10547.035] uds_engine event=session a=0x3 b=0x1
+[10547.035] diag rx SA=0x0E80 TA=0x0100 UDS=10 -> 50 len=6 (final)
+[10547.035] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=4 (final)
+[10547.035] diag rx SA=0x0E80 TA=0x0100 UDS=10 -> 7F len=3 (final)
+[10547.035] diag rx SA=0x0E80 TA=0x0100 UDS=3E -> 7E len=2 (final)
+[10547.035] diag rx SA=0x0E80 TA=0x0100 len=2 -> positive response suppressed
+[10547.286] diag rx SA=0x0E80 TA=0x0100 UDS=19 -> 59 len=6 (final)
+[10547.286] diag rx SA=0x0E80 TA=0x0100 UDS=19 -> 59 len=7 (final)
+[10547.286] diag rx SA=0x0E80 TA=0x0100 UDS=19 -> 59 len=11 (final)
+[10547.286] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 7F len=3 (final)
+[10547.287] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=6 (final)
+[10547.287] uds_engine event=security_invalid_key a=0x1 b=0x0
+[10547.287] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 7F len=3 (final)
+[10547.287] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 7F len=3 (final)
+[10547.287] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=6 (final)
+[10547.287] uds_engine event=security_unlocked a=0x1 b=0x0
+[10547.287] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=2 (final)
+[10547.287] uds_engine event=did_written a=0xd001 b=0x10
+[10547.287] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 6E len=3 (final)
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=19 (final)
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 7F len=3 (final)
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 7F len=3 (final)
+[10547.288] uds_engine event=session a=0x2 b=0x3
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=10 -> 50 len=6 (final)
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 7F len=3 (final)
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=6 (final)
+[10547.288] uds_engine event=security_unlocked a=0x1 b=0x0
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=2 (final)
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 7F len=3 (final)
+[10547.288] uds_engine event=did_written a=0xf190 b=0x11
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 6E len=3 (final)
+[10547.288] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=20 (final)
+[10547.289] uds_engine event=did_written a=0xf190 b=0x11
+[10547.289] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 6E len=3 (final)
+[10547.289] diag rx SA=0x0E80 TA=0x0100 UDS=31 -> 71 len=5 (final)
+[10547.289] diag rx SA=0x0E80 TA=0x0100 UDS=31 -> 7F len=3 (final)
+[10547.289] uds_engine event=session a=0x3 b=0x2
+[10547.289] diag rx SA=0x0E80 TA=0x0100 UDS=10 -> 50 len=6 (final)
+[10547.289] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=6 (final)
+[10547.289] uds_engine event=security_unlocked a=0x1 b=0x0
+[10547.289] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=2 (final)
+[10547.289] uds_engine event=selftest_started a=0x203 b=0x4b0
+[10547.289] diag rx SA=0x0E80 UDS=31 -> 7F 31 78 (pending, polling uds backend)
+[10548.490] uds_engine event=selftest_finished a=0x4b1 b=0x3
+[10548.490] diag delayed final response SA=0x0E80 len=6 after 1201 ms (RCRRP was sent)
+[10548.491] diag rx SA=0x0E80 TA=0x0100 UDS=31 -> 71 len=6 (final)
+[10548.491] uds_engine event=selftest_started a=0x203 b=0x4b0
+[10548.491] diag rx SA=0x0E80 UDS=31 -> 7F 31 78 (pending, polling uds backend)
+[10549.692] uds_engine event=selftest_finished a=0x4b1 b=0x3
+[10549.692] diag delayed final response SA=0x0E80 len=6 after 1201 ms (RCRRP was sent)
+[10549.692] uds_engine event=selftest_started a=0x203 b=0x4b0
+[10549.692] diag rx SA=0x0E80 UDS=31 -> 7F 31 78 (pending, polling uds backend)
+[10550.896] uds_engine event=selftest_finished a=0x4b4 b=0x3
+[10550.896] diag delayed final response SA=0x0E80 len=6 after 1204 ms (RCRRP was sent)
+[10550.896] uds_engine event=dtc_cleared a=0x2 b=0x0
+[10550.896] diag rx SA=0x0E80 TA=0x0100 UDS=14 -> 54 len=1 (final)
+[10550.897] diag rx SA=0x0E80 TA=0x0100 UDS=19 -> 59 len=6 (final)
+[10550.898] diag rx SA=0x0E80 TA=0x0100 UDS=14 -> 7F len=3 (final)
+[10550.898] uds_engine event=ecu_reset a=0x1 b=0x1
+[10550.898] diag rx SA=0x0E80 TA=0x0100 UDS=11 -> 51 len=2 (final)
+[10550.898] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=4 (final)
+[10550.898] diag rx SA=0x0E80 TA=0x0100 UDS=2E -> 7F len=3 (final)
+[10550.898] uds_engine event=dtc_setting a=0x2 b=0x0
+[10550.898] diag rx SA=0x0E80 TA=0x0100 UDS=85 -> C5 len=2 (final)
+[10550.898] uds_engine event=dtc_setting a=0x1 b=0x0
+[10550.898] diag rx SA=0x0E80 TA=0x0100 UDS=85 -> C5 len=2 (final)
+[10550.898] tcp close fd=5 tester=0x0E80 (peer closed)

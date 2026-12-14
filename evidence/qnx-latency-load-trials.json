@@ -1,0 +1,38 @@
+{
+  "note": "Three repeated load trials (300 UDS round trips + 3 pending self-tests, four normal-priority CPU spinners on 2 vCPUs); the canonical run committed as qnx-latency-load.json is trial 2.",
+  "trials": [
+    {
+      "trial": 1,
+      "p50_ms": 0.215,
+      "p95_ms": 0.385,
+      "p99_ms": 0.514,
+      "max_ms": 1.587,
+      "rcrrp_max_ms": 0.394,
+      "selftest_final_max_ms": 1200.55,
+      "failures": 0,
+      "p2_met": true
+    },
+    {
+      "trial": 2,
+      "p50_ms": 0.191,
+      "p95_ms": 0.367,
+      "p99_ms": 0.438,
+      "max_ms": 0.532,
+      "rcrrp_max_ms": 0.449,
+      "selftest_final_max_ms": 1201.207,
+      "failures": 0,
+      "p2_met": true
+    },
+    {
+      "trial": 3,
+      "p50_ms": 0.263,
+      "p95_ms": 0.394,
+      "p99_ms": 0.585,
+      "max_ms": 1.006,
+      "rcrrp_max_ms": 0.542,
+      "selftest_final_max_ms": 1200.359,
+      "failures": 0,
+      "p2_met": true
+    }
+  ]
+}

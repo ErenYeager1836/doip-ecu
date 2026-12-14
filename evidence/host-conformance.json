@@ -1,0 +1,262 @@
+{
+  "target": "127.0.0.1:13490",
+  "passed": 39,
+  "total": 39,
+  "failed": false,
+  "duration_s": 4.378,
+  "results": [
+    {
+      "name": "UDP vehicle identification request (0x0001) -> announcement (0x0004, 33 bytes)",
+      "ok": true,
+      "detail": "VIN=1NX8D0ECU00000001 EID=020000000001 GID=020000000002 LA=0x0100",
+      "ms": 0.449
+    },
+    {
+      "name": "UDP vehicle identification by matching EID (0x0002)",
+      "ok": true,
+      "detail": "matching EID answered",
+      "ms": 0.25
+    },
+    {
+      "name": "UDP vehicle identification by different EID is ignored",
+      "ok": true,
+      "detail": "ignored in 250 ms",
+      "ms": 250.396
+    },
+    {
+      "name": "UDP vehicle identification by matching VIN (0x0003)",
+      "ok": true,
+      "detail": "matching VIN answered",
+      "ms": 0.334
+    },
+    {
+      "name": "UDP vehicle identification by different VIN is ignored",
+      "ok": true,
+      "detail": "ignored in 250 ms",
+      "ms": 250.399
+    },
+    {
+      "name": "UDP entity status request (0x4001) -> node=0x01, 4 sockets, 16384-byte max",
+      "ok": true,
+      "detail": "node=0x01 max_sockets=4 open=0 max_data=16384",
+      "ms": 0.405
+    },
+    {
+      "name": "UDP diagnostic power mode request (0x4003) -> ready (0x01)",
+      "ok": true,
+      "detail": "diagnostic power mode = ready (0x01)",
+      "ms": 0.277
+    },
+    {
+      "name": "UDP diagnostic message (TCP-only) rejected with header NACK 0x01",
+      "ok": true,
+      "detail": "generic header NACK 0x01 (unknown payload type on UDP)",
+      "ms": 0.142
+    },
+    {
+      "name": "TCP routing activation request (0x0005) accepted with code 0x10",
+      "ok": true,
+      "detail": "SA=0x0E80 entity=0x0100 code=0x10",
+      "ms": 4.44
+    },
+    {
+      "name": "TCP routing activation is idempotent for the same SA on the same socket",
+      "ok": true,
+      "detail": "same SA on same socket accepted again",
+      "ms": 0.55
+    },
+    {
+      "name": "Routing activation with unknown tester SA -> code 0x00 and close",
+      "ok": true,
+      "detail": "code 0x00, socket closed",
+      "ms": 0.335
+    },
+    {
+      "name": "Routing activation with unsupported activation type -> code 0x06 and close",
+      "ok": true,
+      "detail": "code 0x06, socket closed",
+      "ms": 0.268
+    },
+    {
+      "name": "Routing activation with 5-byte payload -> generic NACK 0x04 and close",
+      "ok": true,
+      "detail": "generic NACK 0x04, socket closed",
+      "ms": 0.198
+    },
+    {
+      "name": "DoIP header with bad inverse version -> generic NACK 0x00 and close",
+      "ok": true,
+      "detail": "generic NACK 0x00, socket closed",
+      "ms": 0.18
+    },
+    {
+      "name": "DoIP header with unsupported protocol version (0x04) -> generic NACK 0x00 and close",
+      "ok": true,
+      "detail": "generic NACK 0x00, socket closed",
+      "ms": 0.172
+    },
+    {
+      "name": "Unknown TCP payload type -> generic NACK 0x01, connection stays open",
+      "ok": true,
+      "detail": "generic NACK 0x01; connection still serves 0x4003",
+      "ms": 0.247
+    },
+    {
+      "name": "Diagnostic message before routing activation -> NACK 0x02 and close",
+      "ok": true,
+      "detail": "diagnostic NACK 0x02, socket closed",
+      "ms": 0.198
+    },
+    {
+      "name": "Diagnostic message to unknown target address -> NACK 0x03, socket stays open",
+      "ok": true,
+      "detail": "diagnostic NACK 0x03; socket stays usable",
+      "ms": 0.418
+    },
+    {
+      "name": "DoIP payload length above 16384 -> generic NACK 0x02 and close",
+      "ok": true,
+      "detail": "generic NACK 0x02, socket closed",
+      "ms": 0.333
+    },
+    {
+      "name": "Concurrent TCP_DATA sockets: duplicate SA 0x03, max 4 active, 5th denied 0x01",
+      "ok": true,
+      "detail": "duplicate SA -> 0x03; 4 concurrent sockets; 5th -> 0x01",
+      "ms": 1.166
+    },
+    {
+      "name": "Second activation with a different SA on an active socket -> code 0x02 and close",
+      "ok": true,
+      "detail": "code 0x02, socket closed",
+      "ms": 0.28
+    },
+    {
+      "name": "Diagnostic message with SA different from activated route -> NACK 0x02 and close",
+      "ok": true,
+      "detail": "diagnostic NACK 0x02, socket closed",
+      "ms": 0.265
+    },
+    {
+      "name": "Two DoIP frames coalesced in one TCP segment are both processed",
+      "ok": true,
+      "detail": "two frames in one TCP segment answered in order",
+      "ms": 0.29
+    },
+    {
+      "name": "Vehicle identification request over TCP returns announcement",
+      "ok": true,
+      "detail": "announcement returned over TCP",
+      "ms": 0.168
+    },
+    {
+      "name": "UDS 0x22 ReadDataByIdentifier F190 (VIN)",
+      "ok": true,
+      "detail": "VIN=1NX8D0ECU00000001 ack=0.05 ms total=0.08 ms",
+      "ms": 0.106
+    },
+    {
+      "name": "UDS 0x22 ReadDataByIdentifier with four DIDs in one request",
+      "ok": true,
+      "detail": "F187=DOIP-ECU-0001 F195=QNX8.0.1 session=0x01",
+      "ms": 0.119
+    },
+    {
+      "name": "UDS 0x22 error paths (unknown DID 0x31, malformed length 0x13)",
+      "ok": true,
+      "detail": "unknown DID -> 0x31, odd length -> 0x13",
+      "ms": 0.179
+    },
+    {
+      "name": "Unknown UDS service 0x99 -> NRC 0x11 serviceNotSupported",
+      "ok": true,
+      "detail": "7F 99 11",
+      "ms": 0.114
+    },
+    {
+      "name": "UDS 0x10 DiagnosticSessionControl -> extended session and timing record",
+      "ok": true,
+      "detail": "50 03 00 32 01 F4 (P2=50 ms, P2*=5000 ms); active session DID = 03",
+      "ms": 0.302
+    },
+    {
+      "name": "UDS 0x3E TesterPresent and suppressPosRspMsgIndicationBit",
+      "ok": true,
+      "detail": "3E 00 -> 7E 00; 3E 80 -> ACK only, no UDS response",
+      "ms": 250.551
+    },
+    {
+      "name": "UDS 0x19 ReadDTCInformation (0x01 count, 0x02 by status mask, 0x0A all)",
+      "ok": true,
+      "detail": "0x19 01/02/0A: 2 DTCs (010203 status 09, C10001 status 08)",
+      "ms": 0.607
+    },
+    {
+      "name": "UDS 0x27 SecurityAccess + 0x2E WriteDataByIdentifier (extended session)",
+      "ok": true,
+      "detail": "locked->0x33, bad key->0x35, no seed->0x24, unlock->67 02, write/read 0xD001='DoIPlane-qnx-8.0'",
+      "ms": 1.554
+    },
+    {
+      "name": "UDS 0x2E VIN write in programming session with security + validation",
+      "ok": true,
+      "detail": "extended->0x22, locked programming->0x33, invalid char->0x31, write VIN ok, restored",
+      "ms": 0.771
+    },
+    {
+      "name": "UDS 0x31 RoutineControl quick check (0x0202)",
+      "ok": true,
+      "detail": "routine 0x0202 -> 71 01 02 02 00 (pass); unknown routine -> 0x31",
+      "ms": 0.119
+    },
+    {
+      "name": "UDS 0x31 self-test returns NRC 0x78 within P2 then final result within P2*",
+      "ok": true,
+      "detail": "RCRRP in 0.06 ms (< P2 50 ms), final in 1201 ms, 3 checks passed",
+      "ms": 1202.136
+    },
+    {
+      "name": "Request during pending self-test gets UDS NRC 0x21, final response still delivered",
+      "ok": true,
+      "detail": "probe while pending -> NRC 0x21 busyRepeatRequest; delayed final still delivered (1204 ms)",
+      "ms": 2405.155
+    },
+    {
+      "name": "UDS 0x14 ClearDiagnosticInformation and 0x11 ECUReset",
+      "ok": true,
+      "detail": "0x14 clear -> 54; count 0; 0x11 hard reset -> 51 01, default session, security relocked",
+      "ms": 1.932
+    },
+    {
+      "name": "UDS 0x85 ControlDTCSetting on/off",
+      "ok": true,
+      "detail": "85 02 -> C5 02, 85 01 -> C5 01",
+      "ms": 0.174
+    },
+    {
+      "name": "UDS round-trip latency within P2Server_max (50 ms)",
+      "ok": true,
+      "detail": "4 timed transactions, median=0.08 ms, worst-normal=0.08 ms",
+      "ms": 0.035
+    }
+  ],
+  "latencies": [
+    {
+      "name": "0x22 ReadDataByIdentifier (VIN)",
+      "ms": 0.076
+    },
+    {
+      "name": "0x10 DiagnosticSessionControl",
+      "ms": 0.069
+    },
+    {
+      "name": "0x31 self-test RCRRP (0x78)",
+      "ms": 0.065
+    },
+    {
+      "name": "0x31 self-test final response",
+      "ms": 1201.239
+    }
+  ],
+  "timestamp_utc": "2026-12-14T17:32:16Z"
+}

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  host-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build host binaries (gcc -Wall -Wextra -Werror)
+        run: make -C target host
+
+      - name: UDS engine unit tests
+        run: ./target/build/host/test_uds_engine | tee /tmp/unit.txt
+
+      - name: Host CI (conformance + alive-check suites)
+        run: ./scripts/run_host_ci.sh
+
+      - name: Python syntax check
+        run: python3 -m py_compile tools/*.py
+
+      - name: Independent client interop against host simulator
+        run: |
+          ./target/build/host/doipd_host --port 13492 > /tmp/host-interop-sim.log 2>&1 &
+          SIM_PID=$!
+          trap 'kill $SIM_PID 2>/dev/null || true' EXIT
+          sleep 0.5
+          python3 -m pip install --quiet doipclient udsoncan
+          PYTHONPATH=tools python3 tools/udsoncan_interop.py --host 127.0.0.1 --port 13492

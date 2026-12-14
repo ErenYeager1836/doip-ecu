@@ -1,0 +1,33 @@
+$ uname -a
+QNX doip-ecu 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+$ pidin -F '%N %p %S' | grep -E 'uds_core|doipd'
+uds_core            30f 0000000006800000
+doipd               25f 0000000006801000
+$ /tmp/diagctl status
+{"session":"default","security_level":0,"dtc_setting":1,"dtc_count":2,"pending":0,"requests":308,"negative_responses":0,"response_pending":3,"reset_count":0,"selftest_done":1,"vin":"1NX8D0ECU00000001","config":"default","dtcs":[{"code":"0x010203","status":9},{"code":"0xC10001","status":8}]}
+$ tail -n 12 /tmp/uds_core.log
+[1942.332] uds_engine event: session (a=0x3 b=0x1)
+[1942.333] uds_engine event: security_unlocked (a=0x1 b=0x0)
+[1942.334] uds_engine event: selftest_started (a=0x203 b=0x4B0)
+[1943.534] uds_engine event: selftest_finished (a=0x4B0 b=0x3)
+[1943.534] pending routine finished: final response len=6
+[1943.535] uds_engine event: selftest_started (a=0x203 b=0x4B0)
+[1944.735] uds_engine event: selftest_finished (a=0x4B0 b=0x3)
+[1944.735] pending routine finished: final response len=6
+[1944.736] uds_engine event: selftest_started (a=0x203 b=0x4B0)
+[1945.936] uds_engine event: selftest_finished (a=0x4B0 b=0x3)
+[1945.936] pending routine finished: final response len=6
+[1949.813] uds_engine event: s3_timeout (a=0x3 b=0x1)
+$ tail -n 12 /tmp/doipd.log
+[1942.332] diag rx SA=0x0E80 TA=0x0100 UDS=10 -> 50 len=6 (final)
+[1942.333] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=6 (final)
+[1942.333] diag rx SA=0x0E80 TA=0x0100 UDS=27 -> 67 len=2 (final)
+[1942.334] diag rx SA=0x0E80 UDS=31 -> 7F 31 78 (pending, polling uds backend)
+[1943.534] diag delayed final response SA=0x0E80 len=6 after 1200 ms (RCRRP was sent)
+[1943.535] diag rx SA=0x0E80 TA=0x0100 UDS=3E -> 7E len=2 (final)
+[1943.535] diag rx SA=0x0E80 UDS=31 -> 7F 31 78 (pending, polling uds backend)
+[1944.735] diag delayed final response SA=0x0E80 len=6 after 1200 ms (RCRRP was sent)
+[1944.736] diag rx SA=0x0E80 TA=0x0100 UDS=3E -> 7E len=2 (final)
+[1944.736] diag rx SA=0x0E80 UDS=31 -> 7F 31 78 (pending, polling uds backend)
+[1945.936] diag delayed final response SA=0x0E80 len=6 after 1200 ms (RCRRP was sent)
+[1945.936] tcp close fd=5 tester=0x0E80 (peer closed)

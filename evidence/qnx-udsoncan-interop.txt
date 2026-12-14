@@ -1,0 +1,11 @@
+udsoncan/doipclient interop -> 127.0.0.1:13400
+[PASS] 01 udsoncan read_data_by_identifier(0xF190) over doipclient - VIN=1NX8D0ECU00000001
+[PASS] 02 udsoncan change_session(extended) - session=0x03 P2=50 ms P2*=5000 ms
+[PASS] 03 udsoncan read_data_by_identifier([F195,F186,F187]) - F195=QNX8.0.1 F186=0x03 F187=DOIP-ECU-0001
+[PASS] 04 udsoncan get_number_of_dtc_by_status_mask / get_dtc_by_status_mask - confirmed=2, testFailed DTCs=['0x10203']
+[PASS] 05 udsoncan unlock_security_access + write/read 0xD001 - unlocked level 1; wrote/read 0xD001=udsoncan-interop
+[PASS] 06 udsoncan programming session: write VIN 0xF190 and restore - VIN temporarily set to 1HGCM82633A000001 and restored
+[PASS] 07 udsoncan routine_control 0x0202 and pending self-test 0x0203 - 0x0202 pass; 0x0203 pass (3 checks) in 1202 ms via client NRC-0x78 handling
+[PASS] 08 udsoncan clear_dtc + ecu_reset(hard) + session check - clear_dtc -> count 0; ecu_reset(hard) -> session back to default
+
+8/8 independent-client checks passed

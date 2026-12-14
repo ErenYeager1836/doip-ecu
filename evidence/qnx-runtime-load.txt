@@ -1,0 +1,9 @@
+$ uname -a
+QNX doip-ecu 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+$ pidin -F '%N %p' | grep -E 'cpuhog|uds_core|doipd'
+uds_core            30f
+doipd               25f
+cpuhog              10r
+cpuhog              10r
+cpuhog              10r
+cpuhog              10r

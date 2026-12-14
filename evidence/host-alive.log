@@ -1,0 +1,14 @@
+[10550.923] DoIP entity on port 13491: entity=0x0100 VIN=1NX8D0ECU00000001 max_payload=16384 host_sim=yes
+[10551.573] tcp connected from 127.0.0.1:60398 fd=5 slot=0
+[10551.573] routing activated: tester SA=0x0E80 -> entity 0x0100 on fd=5
+[10551.975] alive check request sent to tester SA=0x0E80 on fd=5
+[10551.975] alive check response from SA=0x0E80 after 0 ms
+[10552.016] diag rx SA=0x0E80 TA=0x0100 UDS=22 -> 62 len=20 (final)
+[10552.392] alive check request sent to tester SA=0x0E80 on fd=5
+[10552.392] alive check response from SA=0x0E80 after 0 ms
+[10552.392] tcp close fd=5 tester=0x0E80 (peer closed)
+[10552.393] tcp connected from 127.0.0.1:60410 fd=5 slot=0
+[10552.393] routing activated: tester SA=0x0E81 -> entity 0x0100 on fd=5
+[10552.795] alive check request sent to tester SA=0x0E81 on fd=5
+[10553.598] alive check timed out for tester SA=0x0E81 on fd=5
+[10553.598] tcp close fd=5 tester=0x0E81 (alive check timeout)

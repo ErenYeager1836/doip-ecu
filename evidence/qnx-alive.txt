@@ -1,0 +1,5 @@
+DoIPlane conformance suite -> 127.0.0.1:13400
+[PASS] 01 Alive check: entity sends 0x0007, tester answers 0x0008, link stays up - alive check 0x0007 arrived after 416 ms, tester replied 0x0008, link stayed usable
+[PASS] 02 Alive check timeout: unanswered 0x0007 closes the TCP_DATA socket - unanswered alive check -> socket closed
+
+2/2 checks passed in 2.05 s
