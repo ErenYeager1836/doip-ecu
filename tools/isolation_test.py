@@ -16,6 +16,7 @@ local diagctl utility. The DoIP TCP connection stays open the whole time.
 """
 import argparse
 import json
+import os
 import struct
 import subprocess
 import sys
@@ -30,7 +31,7 @@ def main():
     ap.add_argument("--port", type=int, default=13400)
     ap.add_argument("--qnx-host", default="127.0.0.1")
     ap.add_argument("--ssh-port", type=int, default=2222)
-    ap.add_argument("--ssh-key", default="/tmp/opencode/qnx_key")
+    ap.add_argument("--ssh-key", default=os.path.join(os.path.expanduser("~"), "qnx-runtime", "ssh", "id_ed25519"))
     ap.add_argument("--json")
     args = ap.parse_args()
 
