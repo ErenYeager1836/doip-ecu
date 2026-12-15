@@ -10,6 +10,7 @@ scheduling test under full CPU load.
 > **QNX Global Hackathon 2026 — Automotive & Mobility.**
 > New repository created 14 December 2026 (inside the submission period).
 > License: MIT. **Demo video (2:28, public):** <https://youtu.be/LZQZoonfciE>
+> **Project site & rendered codelab:** <https://erenyeager1836.github.io/doip-ecu/>
 > [Codelab](docs/CODELAB.md) · [Evidence](docs/EVIDENCE.md) ·
 > [Architecture](docs/ARCHITECTURE.md) · [Protocol reference](docs/PROTOCOL.md)
 
